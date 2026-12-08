@@ -1,0 +1,224 @@
+/* Hide all scrollbars in Onboarding flow */
+html,
+body,
+#root,
+.profile-layout,
+.profile-layout *,
+.profile-sidebar,
+.profile-sidebar *,
+.profile-content,
+.profile-content * {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+
+::-webkit-scrollbar,
+*::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+}
+
+/* Full screen onboarding layout with transparent dashboard background */
+.profile-layout {
+  position: relative;
+  background: #ffffff !important;
+}
+
+.profile-bg-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.88;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.profile-sidebar {
+  background: rgba(255, 255, 255, 0.52) !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.78) !important;
+  z-index: 10 !important;
+}
+
+.profile-step.active {
+  background: rgba(255, 255, 255, 0.72) !important;
+  border: 1px solid rgba(17, 17, 17, 0.14) !important;
+}
+
+.profile-step.active .step-number {
+  background: #111111 !important;
+  color: #ffffff !important;
+}
+
+.profile-step.locked {
+  background: rgba(255, 255, 255, 0.35) !important;
+}
+
+.profile-content {
+  position: relative;
+  z-index: 1;
+  background: transparent !important;
+  padding: 35px 50px !important;
+}
+
+.form-card:not(:has(.kyc-cards)):not(.profile-summary-card) {
+  background: rgba(255, 255, 255, 0.52) !important;
+  border: 1px solid rgba(255, 255, 255, 0.78) !important;
+  border-radius: 18px !important;
+  padding: 28px 34px !important;
+  box-shadow: 0 18px 50px rgba(19, 42, 36, 0.06) !important;
+}
+
+.kyc-card,
+.summary-section {
+  background: rgba(255, 255, 255, 0.52) !important;
+  border: 1px solid rgba(255, 255, 255, 0.78) !important;
+  box-shadow: 0 18px 50px rgba(19, 42, 36, 0.06) !important;
+}
+
+.summary-section {
+  padding: 26px 32px !important;
+  border-radius: 16px !important;
+  margin-bottom: 20px !important;
+  box-sizing: border-box !important;
+}
+
+.profile-summary-card .form-header {
+  padding: 0 4px 22px !important;
+  margin-bottom: 22px !important;
+}
+
+.summary-grid {
+  gap: 18px 28px !important;
+}
+
+.summary-grid strong {
+  overflow-wrap: anywhere !important;
+  word-break: break-word !important;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea,
+.file-picker-control,
+.summary-grid input,
+.summary-grid select,
+.summary-grid textarea {
+  background: rgba(255, 255, 255, 0.62) !important;
+  border: 1px solid #d4dfdb !important;
+  color: #132a24 !important;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder,
+.summary-grid input::placeholder,
+.summary-grid textarea::placeholder {
+  color: #8b9995 !important;
+}
+
+.profile-sidebar-header h2,
+.profile-step h4,
+.profile-step.active h4,
+.step-number,
+.form-header h2,
+.kyc-card h3,
+.form-group label,
+.file-picker-button,
+.file-name-button,
+.summary-section-header h3,
+.summary-subsection h4,
+.summary-grid strong,
+.vendor-identity strong {
+  color: #132a24 !important;
+}
+
+.profile-sidebar-header p,
+.profile-step p,
+.profile-step.active p,
+.form-header p,
+.file-hint,
+.summary-grid span,
+.vendor-identity span {
+  color: #5a6b66 !important;
+}
+
+.profile-step.active .step-number {
+  background: #132a24 !important;
+  color: #ffffff !important;
+}
+
+.primary-btn,
+.new-member-button:hover {
+  background: #132a24 !important;
+  color: #ffffff !important;
+  border-color: #132a24 !important;
+}
+
+.primary-btn:hover {
+  background: #1e3d35 !important;
+}
+
+.file-picker-button,
+.new-member-button,
+.summary-cancel-button,
+.summary-edit-button {
+  border-color: #132a24 !important;
+  color: #132a24 !important;
+}
+
+.file-picker-button:hover,
+.summary-cancel-button:hover,
+.summary-edit-button:hover,
+.date-picker-button:hover {
+  background: rgba(19, 42, 36, 0.08) !important;
+}
+
+.date-picker-button {
+  color: #132a24 !important;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #132a24 !important;
+  box-shadow: 0 0 0 2px rgba(19, 42, 36, 0.12) !important;
+}
+
+.form-group input:-webkit-autofill,
+.form-group input:-webkit-autofill:hover,
+.form-group input:-webkit-autofill:focus,
+.form-group select:-webkit-autofill,
+.summary-grid input:-webkit-autofill {
+  -webkit-text-fill-color: #132a24 !important;
+  transition: background-color 99999s ease-in-out 0s !important;
+}
+
+.form-card,
+.profile-summary-card {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  max-width: 640px !important;
+  width: 100% !important;
+}
+
+.form-card:has(.kyc-cards),
+.profile-summary-card {
+  max-width: 960px !important;
+}
+
+/* Hide duplicate native browser calendar indicator */
+.date-picker-control input[type="date"]::-webkit-calendar-picker-indicator {
+  display: none !important;
+  -webkit-appearance: none !important;
+  opacity: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+  pointer-events: none;
+}
